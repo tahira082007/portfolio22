@@ -1,0 +1,156 @@
+/* Global Styles */
+body {
+  margin: 0;
+  font-family: 'Roboto', sans-serif;
+  scroll-behavior: smooth;
+  background: #f0f2f5;
+  color: #333;
+}
+
+/* Section Container */
+.section-container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 80px 20px;
+  text-align: center;
+}
+
+/* Hero / About Section */
+#about {
+  background: linear-gradient(135deg, #f6d365, #fda085);
+  color: #fff;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+
+#about h1 {
+  font-size: 3em;
+  margin-bottom: 20px;
+}
+
+#about p {
+  font-size: 1.5em;
+}
+
+#about span {
+  font-weight: bold;
+  color: #fff;
+  background-color: rgba(0,0,0,0.2);
+  padding: 2px 6px;
+  border-radius: 5px;
+}
+
+/* Skills Section */
+#skills {
+  background: #fff;
+}
+
+#skills h2 {
+  font-size: 2.5em;
+  margin-bottom: 40px;
+}
+
+.skills-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.skill {
+  background: #4CAF50;
+  color: white;
+  padding: 15px 25px;
+  border-radius: 50px;
+  font-weight: bold;
+  font-size: 1.1em;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.skill:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 15px rgba(0,0,0,0.2);
+}
+
+/* Contact Section */
+#contact {
+  background: #f9f9f9;
+}
+
+/* Contact Form Container */
+form#contactForm {
+  max-width: 500px;
+  margin: 0 auto;
+  padding: 40px;
+  background: #fff;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+/* Contact Form Heading */
+form#contactForm h2 {
+  text-align: center;
+  margin-bottom: 30px;
+  font-size: 2em;
+  color: #333;
+}
+
+/* Labels */
+form#contactForm label {
+  display: block;
+  margin-bottom: 5px;
+  color: #555;
+  font-weight: bold;
+}
+
+/* Inputs & Textarea */
+form#contactForm input,
+form#contactForm textarea {
+  width: 100%;
+  padding: 12px 15px;
+  margin-bottom: 20px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  font-size: 16px;
+  transition: all 0.3s ease;
+}
+
+form#contactForm input:focus,
+form#contactForm textarea:focus {
+  border-color: #4CAF50;
+  box-shadow: 0 0 5px #4CAF50;
+  outline: none;
+}
+
+/* Button */
+form#contactForm button {
+  width: 100%;
+  padding: 14px;
+  background: #4CAF50;
+  color: white;
+  font-size: 18px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+form#contactForm button:hover {
+  background: #45a049;
+}
+
+/* Textarea Height */
+form#contactForm textarea {
+  height: 120px;
+  resize: none;
+}
+
+/* Responsive */
+@media(max-width: 600px){
+  #about h1 { font-size: 2.2em; }
+  #about p { font-size: 1.2em; }
+  .skills-list { flex-direction: column; gap: 15px; }
+}
